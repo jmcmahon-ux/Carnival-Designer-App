@@ -1,0 +1,8 @@
+{
+  "name": "Carnival Ninja Architect",
+  "description": "A creative 6th-grade engineering mentor app for designing carnival attractions using simple machines and a strict budget.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
